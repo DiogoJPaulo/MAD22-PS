@@ -76,19 +76,24 @@ hf download DiogoJPaulo/MAD22-PS --repo-type dataset --local-dir data/MAD22-PS
 ```
 MAD22-PS/
 ├── C250i/
-│   ├── 300dpi/
-│   │   ├── bonafide/
-│   │   ├── opencv/
-│   │   ├── facemorpher/
-│   │   ├── webmorph/
-│   │   ├── mipgan_1/
-│   │   ├── mipgan_2/
-│   │   └── mordiff/
-│   └── 600dpi/
-│       └── ...
+│   ├── 300dpi/
+│   │   ├── BonaFide/
+│   │   ├── FaceMorpher/
+│   │   ├── MIPGAN_I/
+│   │   ├── MIPGAN_II/
+│   │   ├── Mordiff/
+│   │   ├── OpenCV/
+│   │   └── Webmorph/
+│   └── 600dpi/
+│       └── ...
+├── C300i/
+│   └── 300dpi/
+│       └── ...
 └── C450i/
     ├── 300dpi/
+    │   └── ...
     └── 600dpi/
+        └── ...
 ```
 
 The digital images are **not** included. To reproduce the digital reference results, obtain them from the original sources:
